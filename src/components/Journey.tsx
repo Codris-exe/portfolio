@@ -4,32 +4,32 @@ import { Reveal } from "./Reveal";
 
 const items = [
   {
-    period: "2022",
-    label: "Origins",
-    title: "Systems discovery",
-    desc: "Explored server-side logic and system abstraction in Java, building gameplay APIs and backend services.",
-    skills: ["Java", "API engineering"],
-  },
-  {
-    period: "2023",
-    label: "Evolution",
-    title: "3D engines & C++",
-    desc: "Moved into lower-level systems with Unreal Engine, developing RPG mechanics and shader logic.",
-    skills: ["C++", "Unreal Engine", "Game dev"],
-  },
-  {
     period: "2024",
-    label: "Security",
-    title: "ML & fraud detection",
-    desc: "Built real-time link and fraud detection workflows using machine learning to protect web environments.",
-    skills: ["Machine learning", "MLOps", "Security"],
+    label: "Game servers",
+    title: "Scalable Minecraft systems",
+    desc: "Started working on Hypixel SkyBlock, a non-Spigot recreation spanning Minecraft 1.8–1.21 focused on clean abstraction and scalable Java architecture.",
+    skills: ["Java", "Game architecture", "Networking"],
   },
   {
-    period: "Present",
+    period: "2025",
+    label: "Systems & CV",
+    title: "Multi-domain engineering",
+    desc: "Built SheepWars on Minestom 1.21.4, a URL fraud detection browser extension (SafeLink Scanner), MediaPipe hand-tracking gesture control, a C student management CLI, and MongoDB/MySQL tutorials.",
+    skills: ["Java", "Minestom", "JavaScript", "Python", "C"],
+  },
+  {
+    period: "Early 2026",
+    label: "Full-stack web",
+    title: "Intelligent web tooling",
+    desc: "Shipped Smart Link Hub Generator for the Advitiya 2026 hackathon with rule-based routing, click analytics, and MongoDB Atlas, alongside this Next.js portfolio.",
+    skills: ["TypeScript", "Next.js", "MongoDB", "Tailwind CSS"],
+  },
+  {
+    period: "Late 2026",
     label: "Current focus",
-    title: "C++ & full-stack engineering",
-    desc: "Specializing in high-performance C++ architecture alongside scalable full-stack web software.",
-    skills: ["C++ architecture", "Full stack", "Distributed systems"],
+    title: "Simulation & desktop apps",
+    desc: "Worked on Thermo Shelter 1 (Next.js + FastAPI thermal simulator with 3D visualization) and FlowState / Focus Forge (Java 21 + JavaFX desktop productivity analyzer), while practicing DSA in C++.",
+    skills: ["Java 21", "JavaFX", "FastAPI", "TypeScript", "C++"],
     isCurrent: true,
   },
 ];
@@ -52,8 +52,8 @@ export default function Journey() {
               </h2>
             </div>
             <p className="max-w-[380px] text-[14px] leading-[1.6] text-[var(--text-secondary)]">
-              From Java gameplay servers to C++ engines and full-stack web
-              applications.
+              Milestones mapped from public GitHub activity between 2024 and
+              2026.
             </p>
           </div>
         </Reveal>
@@ -63,7 +63,6 @@ export default function Journey() {
             {items.map((item, idx) => (
               <Reveal key={item.period} delay={idx * 0.05}>
                 <article className="relative">
-                  {/* Spine dot */}
                   <span
                     aria-hidden="true"
                     className={`absolute -left-[29px] top-2 h-2 w-2 rounded-full border md:-left-[45px] ${
@@ -73,7 +72,6 @@ export default function Journey() {
                     }`}
                   />
 
-                  {/* Desktop left-margin date */}
                   <div className="mb-2 flex items-center gap-2 md:absolute md:-left-48 md:top-0.5 md:mb-0 md:w-32 md:flex-col md:items-end md:gap-0.5 md:text-right">
                     <span className="font-mono text-[13px] font-medium tabular-nums text-[var(--text-primary)]">
                       {item.period}
@@ -94,7 +92,7 @@ export default function Journey() {
                         </span>
                       )}
                     </div>
-                    <p className="mt-2 max-w-[600px] text-[14px] leading-[1.6] text-[var(--text-secondary)]">
+                    <p className="mt-2 max-w-[620px] text-[14px] leading-[1.6] text-[var(--text-secondary)]">
                       {item.desc}
                     </p>
                     <div className="mt-4 flex flex-wrap gap-2">

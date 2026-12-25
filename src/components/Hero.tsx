@@ -109,28 +109,28 @@ export default function Hero() {
           >
             <div>
               <dt className="text-[12px] text-[var(--text-muted)]">
-                Experience
+                Public repos
               </dt>
               <dd className="mt-1 font-mono text-[20px] font-medium tabular-nums text-[var(--text-primary)]">
-                3+ yrs
+                15
               </dd>
             </div>
             <div>
               <dt className="text-[12px] text-[var(--text-muted)]">
-                Shipped projects
+                On GitHub since
               </dt>
               <dd className="mt-1 font-mono text-[20px] font-medium tabular-nums text-[var(--text-primary)]">
-                8+
+                2024
               </dd>
             </div>
             <div>
               <dt className="text-[12px] text-[var(--text-muted)]">Contact</dt>
               <dd className="mt-1 text-[14px] text-[var(--text-secondary)]">
                 <a
-                  href="mailto:codris1@outlook.com"
+                  href="mailto:rishab1928@outlook.com"
                   className="transition-colors duration-150 hover:text-[var(--text-primary)]"
                 >
-                  codris1@outlook.com
+                  rishab1928@outlook.com
                 </a>
               </dd>
             </div>

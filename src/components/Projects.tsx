@@ -1,51 +1,70 @@
 "use client";
 
-import Image from "next/image";
 import { ArrowUpRight } from "lucide-react";
 import { Reveal } from "./Reveal";
 
 const projects = [
   {
     num: "01",
-    title: "3D RPG Engine",
-    category: "C++ · Unreal Engine · Systems",
-    link: "https://github.com/Codris-exe/RPGGame",
-    image: "/project_rpg.png",
+    title: "FlowState",
+    subtitle: "Focus Forge",
+    description:
+      "Desktop distraction and productivity analyzer built with Java 21, JavaFX, Maven, and native OS integration via JNA.",
+    stack: ["Java 21", "JavaFX", "JNA", "Maven"],
+    repo: "https://github.com/Codris-exe/FlowState",
+    year: "2026",
   },
   {
     num: "02",
-    title: "Smart Link Hub",
-    category: "Full stack · Next.js · Performance",
-    link: "https://github.com/Codris-exe/Smart-Link-Hub-Generator",
-    image: "/project_smart_link_hub.png",
+    title: "Thermo Shelter 1",
+    subtitle: "Passive thermal simulator",
+    description:
+      "Physics-based shelter thermal simulation platform combining real weather data, solar modeling, 3D visualization, and FastAPI analysis.",
+    stack: ["TypeScript", "Next.js", "FastAPI", "Python"],
+    repo: "https://github.com/Codris-exe/thermo-shelter-1",
+    live: "https://tekathon-sand.vercel.app",
+    year: "2026",
   },
   {
     num: "03",
-    title: "Fake Link Detector",
-    category: "JavaScript · ML · Security",
-    link: "https://github.com/Codris-exe/FakeLinkDetector",
-    image: "/project_db.png",
+    title: "Smart Link Hub",
+    subtitle: "Advitiya 2026",
+    description:
+      "Dynamic link management platform with time, device, location, and click-based routing rules plus traffic analytics.",
+    stack: ["TypeScript", "Next.js", "React", "MongoDB"],
+    repo: "https://github.com/Codris-exe/Smart-Link-Hub-Generator",
+    live: "https://smart-link-hub-generator-eight.vercel.app",
+    year: "2026",
   },
   {
     num: "04",
     title: "Hypixel SkyBlock",
-    category: "Java · Systems migration · Game logic",
-    link: "https://github.com/Codris-exe/HypixelSkyBlock",
-    image: "/project_sky_block.png",
+    subtitle: "Minecraft 1.8–1.21",
+    description:
+      "Non-Spigot recreation of Hypixel SkyBlock focused on a properly abstracted, modular, and scalable Java codebase.",
+    stack: ["Java", "Game architecture", "Networking"],
+    repo: "https://github.com/Codris-exe/HypixelSkyBlock",
+    year: "2024–2026",
   },
   {
     num: "05",
-    title: "Hand Tracking AI",
-    category: "Python · Computer vision · MediaPipe",
-    link: "https://github.com/Codris-exe/HAND-TRACKING-GESTURE-2",
-    image: "/project_hand.png",
+    title: "SafeLink Scanner",
+    subtitle: "Browser extension",
+    description:
+      "URL fraud and phishing detection extension featuring real-time tab scanning, homograph checks, and 0–100 risk scoring.",
+    stack: ["JavaScript", "Web extension", "Security"],
+    repo: "https://github.com/Codris-exe/FakeLinkDetector",
+    year: "2025",
   },
   {
     num: "06",
     title: "SheepWars Remake",
-    category: "Java · Game networking",
-    link: "https://github.com/Codris-exe/sheepwars",
-    image: "/project_sheep_wars.png",
+    subtitle: "Minestom 1.21.4",
+    description:
+      "Remake of the Hypixel SheepWars minigame implemented from scratch on the lightweight Minestom server library.",
+    stack: ["Java", "Minestom", "Multiplayer"],
+    repo: "https://github.com/Codris-exe/sheepwars",
+    year: "2025",
   },
 ];
 
@@ -67,61 +86,78 @@ export default function Projects() {
               </h2>
             </div>
             <a
-              href="https://github.com/Codris-exe"
+              href="https://github.com/Codris-exe?tab=repositories"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1.5 text-[14px] text-[var(--text-secondary)] transition-colors duration-150 hover:text-[var(--text-primary)]"
             >
-              <span>All repositories</span>
+              <span>All 15 repositories</span>
               <ArrowUpRight size={15} strokeWidth={1.5} />
             </a>
           </div>
         </Reveal>
 
-        <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
           {projects.map((project, idx) => (
             <Reveal key={project.num} delay={idx * 0.04}>
-              <a
-                href={project.link}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="group flex h-full flex-col rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-2 transition-colors duration-150 hover:border-[var(--border-hover)] hover:bg-[var(--surface-raised)]/60"
-              >
-                <div className="relative aspect-[16/10] w-full overflow-hidden rounded-lg bg-[var(--bg-deep)]">
-                  <Image
-                    src={project.image}
-                    alt={`${project.title} preview`}
-                    fill
-                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                    className="object-cover opacity-80 saturate-[0.72] transition-[opacity,transform] duration-200 group-hover:opacity-100"
-                  />
-                  <div
-                    className="absolute inset-0 bg-[var(--bg-deep)]/20 transition-opacity duration-200 group-hover:opacity-0"
-                    aria-hidden="true"
-                  />
-                </div>
-
-                <div className="flex flex-1 flex-col justify-between p-4">
-                  <div className="flex items-start justify-between gap-3">
-                    <div>
-                      <span className="font-mono text-[12px] tabular-nums text-[var(--text-muted)]">
-                        {project.num}
-                      </span>
-                      <h3 className="mt-1 text-[16px] font-medium text-[var(--text-primary)]">
-                        {project.title}
-                      </h3>
-                    </div>
-                    <ArrowUpRight
-                      size={16}
-                      strokeWidth={1.5}
-                      className="mt-0.5 shrink-0 text-[var(--text-muted)] transition-[color,transform] duration-150 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-[var(--text-primary)]"
-                    />
+              <article className="flex h-full flex-col justify-between rounded-xl border border-[var(--border)] bg-[var(--surface)] p-6 transition-colors duration-150 hover:border-[var(--border-hover)]">
+                <div>
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="font-mono text-[12px] tabular-nums text-[var(--text-muted)]">
+                      {project.num}
+                    </span>
+                    <span className="font-mono text-[12px] tabular-nums text-[var(--text-muted)]">
+                      {project.year}
+                    </span>
                   </div>
-                  <p className="mt-3 text-[13px] text-[var(--text-secondary)]">
-                    {project.category}
+
+                  <h3 className="mt-4 text-[18px] font-medium tracking-[-0.01em] text-[var(--text-primary)]">
+                    {project.title}
+                  </h3>
+                  <p className="mt-0.5 text-[13px] text-[var(--text-muted)]">
+                    {project.subtitle}
+                  </p>
+                  <p className="mt-3 text-[14px] leading-[1.6] text-[var(--text-secondary)]">
+                    {project.description}
                   </p>
                 </div>
-              </a>
+
+                <div className="mt-6 border-t border-[var(--border)] pt-4">
+                  <div className="flex flex-wrap gap-1.5">
+                    {project.stack.map((tech) => (
+                      <span
+                        key={tech}
+                        className="rounded-md border border-[var(--border)] bg-[var(--surface-raised)] px-2 py-0.5 text-[12px] text-[var(--text-secondary)]"
+                      >
+                        {tech}
+                      </span>
+                    ))}
+                  </div>
+
+                  <div className="mt-4 flex items-center gap-4">
+                    <a
+                      href={project.repo}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 text-[13px] font-medium text-[var(--text-primary)] transition-colors duration-150 hover:text-[var(--accent)]"
+                    >
+                      <span>Source</span>
+                      <ArrowUpRight size={14} strokeWidth={1.5} />
+                    </a>
+                    {project.live && (
+                      <a
+                        href={project.live}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1 text-[13px] text-[var(--text-secondary)] transition-colors duration-150 hover:text-[var(--text-primary)]"
+                      >
+                        <span>Live demo</span>
+                        <ArrowUpRight size={14} strokeWidth={1.5} />
+                      </a>
+                    )}
+                  </div>
+                </div>
+              </article>
             </Reveal>
           ))}
         </div>

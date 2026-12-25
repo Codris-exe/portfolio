@@ -5,21 +5,27 @@ import { Reveal } from "./Reveal";
 const skillCategories = [
   {
     index: "01",
-    title: "Backend",
-    description: "Systems logic, APIs, and low-level performance.",
-    skills: ["Java", "Python", "Node.js", "C++"],
+    title: "Languages",
+    description: "Primary languages across systems, backend, and web repositories.",
+    skills: ["Java", "TypeScript", "C++", "C", "Python", "JavaScript", "Kotlin"],
   },
   {
     index: "02",
-    title: "Frontend",
-    description: "Interfaces and responsive web applications.",
-    skills: ["React", "HTML5", "CSS3", "JavaScript"],
+    title: "Web & backend",
+    description: "Full-stack interfaces, REST APIs, and browser extensions.",
+    skills: ["Next.js", "React", "Node.js", "FastAPI", "Tailwind CSS", "HTML5", "CSS3"],
   },
   {
     index: "03",
-    title: "Database",
-    description: "Relational and document data modeling.",
-    skills: ["MySQL", "MongoDB"],
+    title: "Game & desktop",
+    description: "Game servers, native desktop tools, and computer vision.",
+    skills: ["Minestom", "JavaFX", "JNA", "Unreal Engine", "Unity", "MediaPipe"],
+  },
+  {
+    index: "04",
+    title: "Data & tooling",
+    description: "Databases, build pipelines, and deployment platforms.",
+    skills: ["MongoDB", "MySQL", "SQLite", "Redis", "Apache Maven", "Docker", "Git"],
   },
 ];
 
@@ -38,13 +44,12 @@ export default function Skills() {
               </h2>
             </div>
             <p className="max-w-[380px] text-[14px] leading-[1.6] text-[var(--text-secondary)]">
-              Tools I use regularly across game engines, server backends, and
-              web products.
+              Derived directly from active repositories and my GitHub stack.
             </p>
           </div>
         </Reveal>
 
-        <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-3">
+        <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2">
           {skillCategories.map((category, idx) => (
             <Reveal key={category.title} delay={idx * 0.05}>
               <div className="flex h-full flex-col rounded-xl border border-[var(--border)] bg-[var(--surface)] p-6">

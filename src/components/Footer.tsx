@@ -31,11 +31,11 @@ export default function Footer() {
               </p>
               <div className="mt-8">
                 <a
-                  href="mailto:codris1@outlook.com"
+                  href="mailto:rishab1928@outlook.com"
                   className="inline-flex h-11 items-center justify-center gap-2 rounded-lg bg-[var(--text-primary)] px-5 text-[14px] font-medium text-[var(--bg-deep)] transition-colors duration-150 hover:bg-white"
                 >
                   <Mail size={16} strokeWidth={1.5} />
-                  <span>codris1@outlook.com</span>
+                  <span>rishab1928@outlook.com</span>
                 </a>
               </div>
             </div>

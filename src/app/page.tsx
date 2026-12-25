@@ -4,7 +4,6 @@ import Skills from "@/components/Skills";
 import Journey from "@/components/Journey";
 import Projects from "@/components/Projects";
 import Footer from "@/components/Footer";
-import BackgroundMusic from "@/components/BackgroundMusic";
 
 export default function Home() {
   return (
@@ -17,7 +16,6 @@ export default function Home() {
         <Projects />
       </main>
       <Footer />
-      <BackgroundMusic />
     </div>
   );
 }
