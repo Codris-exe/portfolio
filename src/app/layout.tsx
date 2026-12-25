@@ -1,23 +1,23 @@
 import type { Metadata } from "next";
-import { Oswald, Roboto } from "next/font/google";
+import { Geist, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
-import "@fortawesome/fontawesome-free/css/all.min.css";
 
-const oswald = Oswald({
-  variable: "--font-oswald",
+const geist = Geist({
+  variable: "--font-geist",
   subsets: ["latin"],
-  weight: ["500", "700"],
+  weight: ["400", "500", "600"],
 });
 
-const roboto = Roboto({
-  variable: "--font-roboto",
+const jetbrainsMono = JetBrains_Mono({
+  variable: "--font-jetbrains-mono",
   subsets: ["latin"],
-  weight: ["300", "400", "500"],
+  weight: ["400", "500"],
 });
 
 export const metadata: Metadata = {
-  title: "Rishab Gupta | Frontend Developer",
-  description: "A creative developer specializing in Game Interaction Systems and high-performance Web Solutions.",
+  title: "Rishab Gupta — Software Developer",
+  description:
+    "Software developer focused on game interaction systems, C++ and Java backends, and full-stack web applications.",
 };
 
 export default function RootLayout({
@@ -26,8 +26,11 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${oswald.variable} ${roboto.variable}`}>
-      <body className="antialiased">
+    <html
+      lang="en"
+      className={`${geist.variable} ${jetbrainsMono.variable} scroll-smooth`}
+    >
+      <body className="bg-[var(--bg)] text-[var(--text-primary)] font-sans antialiased selection:bg-[var(--accent)]/20 selection:text-[var(--text-primary)]">
         {children}
       </body>
     </html>
